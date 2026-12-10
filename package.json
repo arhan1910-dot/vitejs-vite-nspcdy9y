@@ -9,7 +9,9 @@
     "lint": "oxlint",
     "preview": "vite preview"
   },
-  "dependencies": {
+  "dependencies": {"firebase": "latest",
+   "lucide-react": "latest",
+   "recharts": "latest",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
